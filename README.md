@@ -18,15 +18,16 @@ import firebase from "firebase/app";
 
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyBW-2gHAbTDei5kpnx2U_aG-LJTxrgwrt0",
-  authDomain: "fir-live-blog-d6f43.firebaseapp.com",
-  databaseURL: "https://fir-live-blog-d6f43.firebaseio.com",
-  projectId: "fir-live-blog-d6f43",
-  storageBucket: "fir-live-blog-d6f43.appspot.com",
-  messagingSenderId: "823090351833",
-  appId: "1:823090351833:web:e0ee06bcfd03f95a8678c8",
-  measurementId: "G-D890YWLKGL",
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+  databaseURL: "https://YOUR_PROJECT_ID.firebaseio.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT_ID.appspot.com",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID",
+  measurementId: "YOUR_MEASUREMENT_ID",
 };
+
 
 firebase.initializeApp(firebaseConfig);
 
@@ -49,15 +50,16 @@ import "firebase/firestore"; //New
 
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyBW-2gHAbTDei5kpnx2U_aG-LJTxrgwrt0",
-  authDomain: "fir-live-blog-d6f43.firebaseapp.com",
-  databaseURL: "https://fir-live-blog-d6f43.firebaseio.com",
-  projectId: "fir-live-blog-d6f43",
-  storageBucket: "fir-live-blog-d6f43.appspot.com",
-  messagingSenderId: "823090351833",
-  appId: "1:823090351833:web:e0ee06bcfd03f95a8678c8",
-  measurementId: "G-D890YWLKGL",
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+  databaseURL: "https://YOUR_PROJECT_ID.firebaseio.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT_ID.appspot.com",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID",
+  measurementId: "YOUR_MEASUREMENT_ID",
 };
+
 
 firebase.initializeApp(firebaseConfig);
 export const firestore = firebase.firestore(); //NEW
